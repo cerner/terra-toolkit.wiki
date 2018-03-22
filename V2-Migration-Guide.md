@@ -79,6 +79,7 @@ Change Overview:
 ```
 
 **Note:** Terra no longer supports nightwatch testing and has moved to migrate tests to the webdriver.io testing framework. Why did we switch? 
-    1) Nightwatch/phantomJS is not longer maintained with the release of headless chrome. 
-    2) Webdriver.io is highly configurable, extendable and supports tdd and bdd. Through the use of services, webdriver.io gives us the ability to write bdd tests using mocha-chai syntax, perform accessibility testing and visual-regression testing.
+
+1) Nightwatch/phantomJS is not longer maintained with the release of headless chrome. 
+2) Webdriver.io is highly configurable, extendable and supports tdd and bdd. Through the use of services, webdriver.io gives us the ability to write bdd tests using mocha-chai syntax, perform accessibility testing and visual-regression testing.
  
